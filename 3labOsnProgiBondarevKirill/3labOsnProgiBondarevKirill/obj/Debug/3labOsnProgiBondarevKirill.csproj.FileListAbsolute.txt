@@ -1,0 +1,7 @@
+C:\Users\user\source\repos\3labOsnProgiBondarevKirill\3labOsnProgiBondarevKirill\bin\Debug\3labOsnProgiBondarevKirill.exe.config
+C:\Users\user\source\repos\3labOsnProgiBondarevKirill\3labOsnProgiBondarevKirill\bin\Debug\3labOsnProgiBondarevKirill.exe
+C:\Users\user\source\repos\3labOsnProgiBondarevKirill\3labOsnProgiBondarevKirill\bin\Debug\3labOsnProgiBondarevKirill.pdb
+C:\Users\user\source\repos\3labOsnProgiBondarevKirill\3labOsnProgiBondarevKirill\obj\Debug\3labOsnProgiBondarevKirill.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\3labOsnProgiBondarevKirill\3labOsnProgiBondarevKirill\obj\Debug\3labOsnProgiBondarevKirill.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\3labOsnProgiBondarevKirill\3labOsnProgiBondarevKirill\obj\Debug\3labOsnProgiBondarevKirill.exe
+C:\Users\user\source\repos\3labOsnProgiBondarevKirill\3labOsnProgiBondarevKirill\obj\Debug\3labOsnProgiBondarevKirill.pdb
